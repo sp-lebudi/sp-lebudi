@@ -7,7 +7,7 @@
 
 ## 👨🏽‍💻 About Me
 
-🎓 **BSc Honours in Computer Science (In Progress)**  
+🎓 **BSc Honours in Computer Science Graduant**  
 🎓 **Rhodes University – BSc Computer Science**  
 📚 Majors: Computer Science • Information Systems • Music Theory & Analysis  
 
